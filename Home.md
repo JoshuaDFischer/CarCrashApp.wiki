@@ -1,0 +1,2 @@
+Welcome to the CarCrashApp wiki!
+An application to determine car values based on damage done in crash by other vehicle types. Used Java to properly design an object-oriented environment where different makes, models, and types of vehicles where instantiated. Then ran algorithms to crash each vehicle into the other to determine the depreciated value.
